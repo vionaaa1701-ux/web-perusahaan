@@ -12,6 +12,7 @@ Aplikasi web manajemen pesan kontak perusahaan berbasis PHP & MySQL dengan auten
 - `assets/` — Aset tampilan (CSS, JS, gambar)
 - `database/db_perusahaan.sql` — File backup database SQL
 
+## Alur Penggunaan Aplikasi
 1. Pastikan layanan **Apache** dan **MySQL** sudah aktif di **XAMPP Control Panel**.
 2. Buat database `db_perusahaan` (jika belum ada) dan import file `database/db_perusahaan.sql`.
 3. Buka browser dan akses `http://localhost/web-perusahaan`.
